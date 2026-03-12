@@ -1,0 +1,18 @@
+{
+  "name": "thuonglethi346-hub/whisk_ai_co",
+  "description": "Whisk AI official website backlink helper package.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://www.whisk-ai.co",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Backlink\\\\": "src/"
+    }
+  },
+  "keywords": [
+    "whisk_ai_co"
+  ]
+}
